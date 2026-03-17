@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MMM Group | Dholera Smart City Real Estate</title>
+    <meta name="description" content="Invest in Dholera Smart City with MMM Group. Premium residential, commercial, and industrial plots.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-blue: #0A3D62;
+            --accent-gold: #F4C430;
+            --text-dark: #333333;
+            --text-light: #ffffff;
+            --bg-light: #f4f7f6;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        
+        body { background-color: var(--bg-light); color: var(--text-dark); line-height: 1.6; }
+        
+        /* Navigation */
+        header { background-color: var(--primary-blue); padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; }
+        .logo { color: var(--accent-gold); font-size: 1.5rem; font-weight: 700; text-decoration: none; }
+        nav a { color: var(--text-light); text-decoration: none; margin-left: 2rem; font-weight: 400; transition: color 0.3s; }
+        nav a:hover { color: var(--accent-gold); }
+
+        /* Hero Section */
+        .hero { background: linear-gradient(rgba(10, 61, 98, 0.8), rgba(10, 61, 98, 0.8)), url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80') center/cover; height: 80vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 0 20px; color: var(--text-light); }
+        .hero h1 { font-size: 3.5rem; margin-bottom: 1rem; color: var(--accent-gold); }
+        .hero p { font-size: 1.2rem; margin-bottom: 2rem; max-width: 600px; }
+        .btn { padding: 12px 30px; border: none; border-radius: 5px; cursor: pointer; font-size: 1rem; font-weight: 600; text-decoration: none; transition: transform 0.3s, background 0.3s; }
+        .btn-gold { background-color: var(--accent-gold); color: var(--primary-blue); }
+        .btn-gold:hover { transform: translateY(-3px); background-color: #ffd75e; }
+        .btn-outline { background: transparent; border: 2px solid var(--accent-gold); color: var(--accent-gold); margin-left: 10px; }
+        .btn-outline:hover { background: var(--accent-gold); color: var(--primary-blue); }
+
+        /* Sections */
+        section { padding: 5rem 5%; }
+        .section-title { text-align: center; color: var(--primary-blue); font-size: 2.5rem; margin-bottom: 3rem; }
+        
+        /* Filters */
+        .filters { display: flex; justify-content: center; gap: 1rem; margin-bottom: 2rem; flex-wrap: wrap; }
+        .filter-select { padding: 10px; border: 1px solid #ccc; border-radius: 5px; outline: none; font-family: 'Poppins'; }
+
+        /* Property Grid */
+        .property-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .property-card { background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.1); transition: transform 0.3s; }
+        .property-card:hover { transform: translateY(-10px); }
+        .property-img { width: 100%; height: 200px; object-fit: cover; }
+        .property-info { padding: 1.5rem; }
+        .zone-badge { background: var(--primary-blue); color: var(--accent-gold); padding: 4px 10px; border-radius: 20px; font-size: 0.8rem; font-weight: 600; display: inline-block; margin-bottom: 10px; }
+        .property-title { font-size: 1.2rem; color: var(--primary-blue); margin-bottom: 10px; }
+        .property-details { font-size: 0.9rem; color: #666; margin-bottom: 15px; }
+        .property-price { font-size: 1.3rem; color: var(--accent-gold); font-weight: 700; margin-bottom: 15px; }
+
+        /* Forms */
+        .contact-container { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; }
+        .form-group { margin-bottom: 1.5rem; }
+        .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 5px; font-family: 'Poppins'; }
+        
+        /* WhatsApp Floating Button */
+        .whatsapp-float { position: fixed; bottom: 30px; right: 30px; background-color: #25D366; color: white; border-radius: 50px; padding: 15px 25px; text-decoration: none; font-weight: 600; box-shadow: 0 5px 15px rgba(0,0,0,0.2); z-index: 100; transition: transform 0.3s; }
+        .whatsapp-float:hover { transform: scale(1.05); }
+
+        /* Footer */
+        footer { background: var(--primary-blue); color: white; text-align: center; padding: 2rem 5%; }
+
+        @media(max-width: 768px) {
+            .contact-container { grid-template-columns: 1fr; }
+            nav { display: none; /* In a full build, add a hamburger menu here */ }
+            .hero h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">MMM Group</a>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About Dholera</a>
+            <a href="#listings">Land Listings</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Invest in Dholera Smart City</h1>
+        <p>Secure your future with premium residential, commercial, and industrial plots in India's first Greenfield Smart City.</p>
+        <div>
+            <a href="#contact" class="btn btn-gold">Inquire Now</a>
+            <a href="https://wa.me/910000000000" class="btn btn-outline" target="_blank">WhatsApp Us</a>
+        </div>
+    </section>
+
+    <section id="listings">
+        <h2 class="section-title">Featured Properties</h2>
+        
+        <div class="filters">
+            <select id="zoneFilter" class="filter-select" onchange="filterProperties()">
+                <option value="all">All Zones</option>
+                <option value="Residential">Residential</option>
+                <option value="Commercial">Commercial</option>
+                <option value="Industrial">Industrial</option>
+            </select>
+            <select id="budgetFilter" class="filter-select" onchange="filterProperties()">
+                <option value="all">All Budgets</option>
+                <option value="low">Under ₹50 Lakh</option>
+                <option value="high">Above ₹50 Lakh</option>
+            </select>
+        </div>
+
+        <div class="property-grid" id="propertyGrid">
+            </div>
+    </section>
+
+    <section id="contact" style="background: white;">
+        <h2 class="section-title">Contact MMM Group</h2>
+        <div class="contact-container">
+            <div>
+                <form id="inquiryForm" onsubmit="event.preventDefault(); alert('Inquiry Sent! (Demo)');">
+                    <div class="form-group"><input type="text" placeholder="Your Name" required></div>
+                    <div class="form-group"><input type="tel" placeholder="Phone Number" required></div>
+                    <div class="form-group">
+                        <select required>
+                            <option value="">Interested Property Type</option>
+                            <option value="residential">Residential Plot</option>
+                            <option value="commercial">Commercial Plot</option>
+                        </select>
+                    </div>
+                    <div class="form-group"><textarea rows="4" placeholder="Your Message" required></textarea></div>
+                    <button type="submit" class="btn btn-gold" style="width: 100%;">Submit Inquiry</button>
+                </form>
+            </div>
+            <div>
+                <h3>Our Office</h3>
+                <p style="margin: 1rem 0;">Dholera Smart City, Gujarat, India</p>
+                <p>Email: info@mmmgroup.com</p>
+                <p>Phone: +91 00000 00000</p>
+                <div style="width: 100%; height: 250px; background: #eee; margin-top: 1rem; display: flex; align-items: center; justify-content: center; color: #888; border-radius: 5px;">
+                    [Google Map Embed Here]
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 MMM Group. All rights reserved. Dholera Smart City.</p>
+    </footer>
+
+    <a href="https://wa.me/910000000000" class="whatsapp-float" target="_blank">💬 Chat on WhatsApp</a>
+
+    <script>
+        // CMS Simulation: Array of Objects. 
+        // In a real setup, a CMS updates this JSON data automatically.
+        const properties = [
+            { id: 1, title: "TP2 Premium Residential Plot", zone: "Residential", size: "300 Sq Yards", price: 3500000, priceText: "₹35 Lakhs", img: "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=500&q=80" },
+            { id: 2, title: "Activation Area Commercial", zone: "Commercial", size: "500 Sq Yards", price: 8500000, priceText: "₹85 Lakhs", img: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=500&q=80" },
+            { id: 3, title: "Phase 1 Industrial Land", zone: "Industrial", size: "2000 Sq Yards", price: 15000000, priceText: "₹1.5 Crore", img: "https://images.unsplash.com/photo-1580982335165-22d7de629398?w=500&q=80" },
+            { id: 4, title: "City Center Residential", zone: "Residential", size: "250 Sq Yards", price: 2800000, priceText: "₹28 Lakhs", img: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=500&q=80" },
+            { id: 5, title: "High Street Retail Plot", zone: "Commercial", size: "400 Sq Yards", price: 6500000, priceText: "₹65 Lakhs", img: "https://images.unsplash.com/photo-1555255707-c07966088b7b?w=500&q=80" },
+            { id: 6, title: "Logistics Park Plot", zone: "Industrial", size: "5000 Sq Yards", price: 30000000, priceText: "₹3 Crore", img: "https://images.unsplash.com/photo-1586528116311-ad8ed7453635?w=500&q=80" },
+            { id: 7, title: "Smart Villa Plot", zone: "Residential", size: "400 Sq Yards", price: 4800000, priceText: "₹48 Lakhs", img: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=500&q=80" },
+            { id: 8, title: "IT Park Office Space", zone: "Commercial", size: "1000 Sq Yards", price: 12000000, priceText: "₹1.2 Crore", img: "https://images.unsplash.com/photo-1497366216548-37526070297c?w=500&q=80" },
+            { id: 9, title: "Green Zone Eco Plot", zone: "Residential", size: "500 Sq Yards", price: 5500000, priceText: "₹55 Lakhs", img: "https://images.unsplash.com/photo-1501183638710-841dd1904471?w=500&q=80" },
+            { id: 10, title: "Expressway Facing Commercial", zone: "Commercial", size: "800 Sq Yards", price: 9500000, priceText: "₹95 Lakhs", img: "https://images.unsplash.com/photo-1430285561322-780c604715ce?w=500&q=80" }
+        ];
+
+        const grid = document.getElementById('propertyGrid');
+
+        function renderProperties(data) {
+            grid.innerHTML = '';
+            data.forEach(prop => {
+                const card = `
+                    <div class="property-card">
+                        <img src="${prop.img}" alt="${prop.title}" class="property-img">
+                        <div class="property-info">
+                            <span class="zone-badge">${prop.zone}</span>
+                            <h3 class="property-title">${prop.title}</h3>
+                            <p class="property-details">Plot Size: ${prop.size}</p>
+                            <p class="property-price">${prop.priceText}</p>
+                            <a href="#contact" class="btn btn-gold" style="display: block; text-align: center; padding: 8px;">Inquire Now</a>
+                        </div>
+                    </div>
+                `;
+                grid.innerHTML += card;
+            });
+        }
+
+        function filterProperties() {
+            const zone = document.getElementById('zoneFilter').value;
+            const budget = document.getElementById('budgetFilter').value;
+
+            let filtered = properties;
+
+            if (zone !== 'all') {
+                filtered = filtered.filter(p => p.zone === zone);
+            }
+
+            if (budget !== 'all') {
+                if (budget === 'low') filtered = filtered.filter(p => p.price <= 5000000);
+                if (budget === 'high') filtered = filtered.filter(p => p.price > 5000000);
+            }
+
+            renderProperties(filtered);
+        }
+
+        // Initial Load
+        renderProperties(properties);
+    </script>
+</body>
+</html>
